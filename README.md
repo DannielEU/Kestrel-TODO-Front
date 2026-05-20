@@ -1,59 +1,29 @@
-# Todofront
+# Todofront — Frontend (Angular + Apollo)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.11.
+Aplicación cliente escrita en Angular 21, con soporte SSR y cliente Apollo para consumir la API GraphQL del backend.
 
-## Development server
+## Estructura clave
 
-To start a local development server, run:
+- `src/app/` — Componentes, servicios y configuración de la app.
+- `src/main.ts` — Punto de entrada del cliente.
+- `src/main.server.ts` — Punto de entrada para SSR.
 
-```bash
-ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Inicio rápido
 
 ```bash
-ng generate component component-name
+cd todofront
+npm install
+npm start
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+La aplicación queda disponible en `http://localhost:4200/`.
 
-```bash
-ng generate --help
-```
+## Construcción y SSR
 
-## Building
+- `npm run build` — genera los artefactos de producción.
+- `npm run serve:ssr:todofront` — sirve la app construida con SSR.
 
-To build the project run:
+## Arquitectura y diagramas
 
-```bash
-ng build
-```
+Consulta `ARCHITECTURE.md` en este mismo directorio para descripción de componentes, flujo de datos, decisiones de diseño y diagramas profesionales.
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
